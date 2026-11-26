@@ -1,0 +1,6 @@
+{
+  "name": "Dar Al-Qasr — Gastronomie Marocaine & Orientale",
+  "description": "Restaurant gastronomique marocain et oriental : tajines royaux, couscous, pastillas, grillades et salon de thé dans un cadre architectural d'exception.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-emerald-royal: #064E3B;
+  --color-emerald-deep: #043326;
+  --color-gold-royal: #B8860B;
+  --color-gold-bright: #D4AF37;
+  --color-cream-canvas: #FAF6EE;
+  --color-cream-surface: #F3EBDC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF6EE;
+    color: #14241E;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle Moroccan zellige 8-pointed star geometric hairline tile for architectural trims */
+.zellige-border-strip {
+  background-image: url("data:image/svg+xml,%3Csvg width='32' height='16' viewBox='0 0 32 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M16 0L20 8L16 16L12 8L16 0Z' stroke='%23C59B27' stroke-opacity='0.35' stroke-width='0.9'/%3E%3Cpath d='M0 8L8 4L16 8L8 12L0 8Z' stroke='%23C59B27' stroke-opacity='0.28' stroke-width='0.8'/%3E%3Cpath d='M16 8L24 4L32 8L24 12L16 8Z' stroke='%23C59B27' stroke-opacity='0.28' stroke-width='0.8'/%3E%3Ccircle cx='16' cy='8' r='1.2' fill='%23C59B27' fill-opacity='0.45'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+/* Subtle dark-surface zellige geometric lattice for emerald heritage backdrop */
+.zellige-emerald-lattice {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M32 4L38 26L60 32L38 38L32 60L26 38L4 32L26 26L32 4Z' stroke='%23D4AF37' stroke-opacity='0.08' stroke-width='1'/%3E%3Crect x='14' y='14' width='36' height='36' stroke='%23D4AF37' stroke-opacity='0.06' stroke-width='1' transform='rotate(45 32 32)'/%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+/* Moroccan pointed arch image frame */
+.moroccan-arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+@keyframes gold-shimmer {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+.dar-aymane-shimmer {
+  background: linear-gradient(
+    110deg,
+    #faf6ee 0%,
+    #faf6ee 38%,
+    #f2d583 50%,
+    #faf6ee 62%,
+    #faf6ee 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-shimmer 7s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dar-aymane-shimmer {
+    animation: none;
+    background: none;
+    color: #faf6ee;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
